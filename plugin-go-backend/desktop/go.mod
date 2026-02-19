@@ -11,7 +11,7 @@ require (
 replace anysync-backend/shared => ../shared
 
 require (
-	filippo.io/edwards25519 v1.1.0 // indirect
+	filippo.io/edwards25519 v1.1.1 // indirect
 	github.com/anyproto/any-store v0.4.3 // indirect
 	github.com/anyproto/any-sync v0.11.5 // indirect
 	github.com/anyproto/go-chash v0.1.0 // indirect
